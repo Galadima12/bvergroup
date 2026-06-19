@@ -1,0 +1,12 @@
+{
+  "name": "bver-group",
+  "version": "1.0.0",
+  "description": "BVER GROUP Premium Corporate Landing Page",
+  "type": "module",
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.7"
+  }
+}
